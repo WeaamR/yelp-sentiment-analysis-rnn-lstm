@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets and local configuration
+.env
+*.env
+
+# Downloaded datasets and caches
+data/*
+!data/README.md
+.cache/
+huggingface/
+
+# Trained models and temporary artifacts
+models/
+checkpoints/
+*.keras
+*.h5
+*.pkl
+*.joblib
+*.zip
+*.tmp
+*.log

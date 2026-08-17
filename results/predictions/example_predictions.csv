@@ -1,0 +1,7 @@
+Review Snippet,Actual Label,Simple RNN Prediction,LSTM Prediction
+"Absolutely atrocious service, while there were...",Negative,Negative,Negative
+Worst customer service ever. While some things...,Negative,Negative,Negative
+This was the worst service EVER. Especially with...,Negative,Negative,Negative
+Nightclub rating only... We got lucky because...,Positive,Positive,Positive
+L.A. people are so spoiled with wonderful sushi...,Positive,Positive,Positive
+Great double date place that allowed us to bring...,Positive,Positive,Positive

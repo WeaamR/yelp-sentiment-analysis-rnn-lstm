@@ -1,0 +1,4 @@
+Model,Accuracy,F1 Score,Training Time (seconds),Preprocessing Time (seconds),Best Epoch,Notes
+TF-IDF + Logistic Regression,0.9435,0.9434,4.1,32.2,,Strongest accuracy; TF-IDF time reported separately
+Simple RNN,0.9129,0.914,111.37,,2,Stopped after Epoch 5; instability and positive-class bias
+LSTM,0.9285,0.929,79.14,,2,Stopped after Epoch 5; more balanced class performance
